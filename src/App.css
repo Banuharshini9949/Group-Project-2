@@ -1,0 +1,8 @@
+body {
+  background: hwb(146 15% 47%) !important;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2, h3, h4, h5 {
+  color: #343a40;
+}
